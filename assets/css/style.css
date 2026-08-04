@@ -442,6 +442,7 @@ h1, h2, h3, h4 {
 }
 
 .event-card--cancelled .event-month,
+.event-card--cancelled .event-weekday,
 .event-card--cancelled .event-day {
   color: #fca5a5;
 }
@@ -474,6 +475,16 @@ h1, h2, h3, h4 {
   background: var(--accent-dim);
   border-radius: 6px;
   text-align: center;
+}
+
+.event-weekday {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 0.15rem;
 }
 
 .event-month {
