@@ -34,11 +34,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Ruby
-        # Prefer @v1 so new Ruby versions (e.g. 4.0.1 from .ruby-version) are available
         uses: ruby/setup-ruby@v1
         with:
-          bundler-cache: true # runs 'bundle install' and caches installed gems automatically
-          cache-version: 0 # Increment this number if you need to re-download cached gems
+          bundler-cache: true
+          cache-version: 1 # bump when Ruby/gem lockfile changes
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
@@ -48,7 +47,6 @@ jobs:
         env:
           JEKYLL_ENV: production
       - name: Upload artifact
-        # Automatically uploads an artifact from the './_site' directory by default
         uses: actions/upload-pages-artifact@v3
 
   # Deployment job
