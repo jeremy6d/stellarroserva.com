@@ -79,3 +79,12 @@
   zip: '23606'
   phone: "(757) 782-2334"
   url: https://chefsmarketnewportnews.com/
+- name: Crazy Rooster Brewing Co.
+  slug: crazy-rooster-brewing
+  address: 1560 Oakbridge Dr
+  city: Powhatan
+  state: VA
+  zip: '23139'
+  phone: "(804) 464-2958"
+  url: https://www.crazyroosterbrewing.com/
+

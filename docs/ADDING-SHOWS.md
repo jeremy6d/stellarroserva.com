@@ -53,6 +53,8 @@ The `venue` value must match a **slug** in `_data/venues.yml`. Current venues:
 - `flat-iron-crossroads`
 - `frisbys-restaurant-and-side-bar`
 - `springhill-festival-grounds`
+- `crazy-rooster-brewing`
+- `chef-life-brewery`
 
 ## 4. New venues
 
