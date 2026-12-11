@@ -1,5 +1,5 @@
 ---
-title: Show Title
+# title: Show Title  # optional — omit to use the venue's name as the title
 date: 'YYYY-MM-DD'
 start_time: '19:00'
 end_time: '22:00'

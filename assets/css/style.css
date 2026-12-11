@@ -519,6 +519,9 @@ h1, h2, h3, h4 {
   text-transform: none;
 }
 
+.event-title a { color: inherit; }
+.event-title a:hover { color: var(--accent-hover); text-decoration: underline; }
+
 .event-venue {
   font-size: 0.95rem;
   color: var(--accent);

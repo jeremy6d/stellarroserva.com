@@ -12,6 +12,13 @@ collections:
     output: false
     sort_by: date
 
+defaults:
+  - scope:
+      path: ""
+      type: "events"
+    values:
+      title: ""
+
 plugins:
   - jekyll-feed
   - jekyll-seo-tag

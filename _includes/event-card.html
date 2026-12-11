@@ -20,15 +20,28 @@
     <span class="event-year">{{ event.date | date: '%Y' }}</span>
   </div>
   <div class="event-details">
-    <h3 class="event-title">{{ event.title }}</h3>
-    {% if venue %}
-      <p class="event-venue">
+    {% assign custom_title = event.title | strip %}
+    {% if custom_title != '' %}
+      <h3 class="event-title">{{ custom_title }}</h3>
+      {% if venue %}
+        <p class="event-venue">
+          {% if venue.url != '' %}
+            <a href="{{ venue.url }}" target="_blank" rel="noopener">{{ venue.name }}</a>
+          {% else %}
+            {{ venue.name }}
+          {% endif %}
+        </p>
+      {% endif %}
+    {% elsif venue %}
+      <h3 class="event-title">
         {% if venue.url != '' %}
           <a href="{{ venue.url }}" target="_blank" rel="noopener">{{ venue.name }}</a>
         {% else %}
           {{ venue.name }}
         {% endif %}
-      </p>
+      </h3>
+    {% endif %}
+    {% if venue %}
       <p class="event-location">{{ venue.address }}, {{ venue.city }}, {{ venue.state }} {{ venue.zip }}</p>
     {% endif %}
     <p class="event-time">

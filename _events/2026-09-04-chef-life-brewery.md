@@ -1,5 +1,4 @@
 ---
-title: Chef Life Brewery
 date: 2026-09-04
 start_time: '19:00'
 end_time: '23:00'
